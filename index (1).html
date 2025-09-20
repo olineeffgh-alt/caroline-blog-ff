@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Free Fire & Campuran</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      animation: fadeIn 1.5s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    header {
+      background: #ff4d6d;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background: #ff758f;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffd1dc;
+    }
+    section {
+      padding: 30px 20px;
+    }
+    .card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+      max-width: 800px;
+      animation: slideUp 1s ease;
+    }
+    @keyframes slideUp {
+      from {transform: translateY(30px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+    h2 {
+      margin-top: 0;
+      color: #ff4d6d;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    audio {
+      display: block;
+      margin: 20px auto;
+    }
+    footer {
+      background: #ff4d6d;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Blog Free Fire & Campuran 🎮</h1>
+    <p>tempat cerita, tips, galeri, dan musik santai bareng!</p>
+  </header>
+
+  <nav>
+    <a href="#ff">Free Fire</a>
+    <a href="#tips">Tips</a>
+    <a href="#trik">Trik</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#musik">Musik</a>
+    <a href="#tentang">Tentang</a>
+  </nav>
+
+  <section id="ff">
+    <div class="card">
+      <h2>Kenapa Free Fire Seru?</h2>
+      <p>Free Fire adalah game battle royale populer yang ringan dan penuh strategi. Banyak karakter unik dengan skill berbeda, sehingga pemain bisa menyesuaikan gaya bermainnya. Ditambah lagi event menarik yang selalu update membuat game ini tidak pernah membosankan.</p>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="card">
+      <h2>Tips Main Free Fire</h2>
+      <ul>
+        <li>Pilih karakter sesuai gaya mainmu.</li>
+        <li>Gunakan senjata yang kamu kuasai.</li>
+        <li>Selalu waspada dengan zona aman.</li>
+        <li>Mabar biar makin gampang booyah!</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="trik">
+    <div class="card">
+      <h2>Trik Tambahan</h2>
+      <p>Kalau mau cepet jago, coba trik ini:</p>
+      <ul>
+        <li>Gunakan headphone supaya bisa dengar langkah musuh.</li>
+        <li>Turun di tempat yang sepi dulu biar bisa loot dengan aman.</li>
+        <li>Gunakan gloo wall untuk pertahanan darurat.</li>
+        <li>Pelajari meta senjata terbaru dari update FF.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="galeri">
+    <div class="card">
+      <h2>Galeri Free Fire 📸</h2>
+      <div class="gallery">
+        <img src="https://i.ibb.co/4Vw3v4t/ff1.jpg" alt="Karakter Free Fire">
+        <img src="https://i.ibb.co/6tkxK9x/ff2.jpg" alt="Gameplay Free Fire">
+        <img src="https://i.ibb.co/Ycytr6L/ff3.jpg" alt="Senjata Free Fire">
+        <img src="https://i.ibb.co/ZTzRnQ0/ff4.jpg" alt="Wallpaper Free Fire">
+      </div>
+    </div>
+  </section>
+
+  <section id="musik">
+    <div class="card">
+      <h2>Lagu Favorit 🎶</h2>
+      <p>baca blog ini lebih chill sambil dengerin <b>Seasons – Wave to Earth</b></p>
+      <audio controls loop>
+        <source src="https://dl.dropboxusercontent.com/scl/fi/ov0o5gwkshv1bk1ax1zj1/seasons.mp3?rlkey=abc123&dl=0" type="audio/mpeg">
+        browser kamu tidak mendukung audio tag.
+      </audio>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <div class="card">
+      <h2>Tentang Blog Ini</h2>
+      <p>Blog ini dibuat untuk tugas informatika. Isinya campuran tentang Free Fire, tips, galeri, dan musik favorit. Semoga bermanfaat dan seru dibaca 🩷</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Blog Free Fire Campuran | dibuat oleh Oline untuk tugas informatika 🩷</p>
+  </footer>
+
+</body>
+</html>
